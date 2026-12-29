@@ -15,17 +15,26 @@ Everything runs locally: the models run on my own computer with Ollama, with no 
 | 01 | [Agent from scratch](01-agent-from-scratch/) | Tool calling and the agent loop, using a local model with Ollama |
 | 02 | [Intro to smolagents](02-smolagents-library/) | Rebuilding the agent with a library, writing tools with `@tool`, handling tool failures, and comparing model sizes |
 | 03 | [OpenAI Agents SDK](03-OpenAI-Agent-SDK/) | Connecting the SDK to Ollama, tracing, structured output, handoffs vs agents as tools, tools with a real weather API, and sessions |
+| 04 | [DSPy basics](04-DSPY-basics/) *(in progress)* | Describing tasks with signatures instead of writing prompts, then connecting steps into chains, loops, branches, parallel calls and judges |
 
 ## Next
 
-- DSPy basics: programming models instead of writing prompts
-- Agent memory from scratch: working, episodic, semantic and procedural memory
+- DSPy: a calendar agent, evaluation, tools and RAG
+- Agent memory from scratch: episodic, semantic and procedural memory
 - Mem0 with Ollama, compared with my own version
-- An agent that works on local files
+- An agent that works on local files, safely
 - Multi-agent deep research with MCP
 - Prompt optimization with DSPy and GEPA
 - Fine-tuning a small model, compared with prompt optimization on the same task
-- LangChain and LangGraph
+- LangChain, LangGraph and Temporal
+
+Later, a research track:
+
+- Evaluating agents: finding out why they succeed or fail
+- Post-training small models for multi-turn agents, with SFT and reinforcement learning
+- Making that training faster and cheaper on my own GPU
+- Learning context and memory management instead of designing it by hand
+- Proactive agents that notice needs the user hasn't stated
 
 ## Setup
 
